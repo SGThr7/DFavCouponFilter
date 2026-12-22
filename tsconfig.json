@@ -3,14 +3,13 @@
     "target": "ESNext",
     "useDefineForClassFields": true,
     "module": "ESNext",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
     "strict": true,
     "jsx": "preserve",
     "allowJs": true,
     "checkJs": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "esModuleInterop": true,
     "lib": [
       "ESNext",
       "DOM",
@@ -18,7 +17,6 @@
     ],
     "skipLibCheck": true,
     "noEmit": true,
-    "baseUrl": "./",
     "paths": {
       "@/*": [
         "./src/*"
