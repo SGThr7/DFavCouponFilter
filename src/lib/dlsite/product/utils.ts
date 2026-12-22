@@ -25,7 +25,7 @@ export function parseId(productDom: HTMLElement): ProductId | null {
  * 作品タイトルを取得します
  */
 export function parseTitle(productDom: HTMLElement): string | null {
-	const productLink = productDom.querySelector<HTMLAnchorElement>('.work_name > a')
+	const productLink = productDom.querySelector<HTMLAnchorElement>('.work_name a')
 	const title = productLink?.getAttribute('title') ?? productLink?.textContent
 	if (title == null) {
 		console.warn('Failed to find product link', productDom)

@@ -211,7 +211,6 @@ export class DPCManager {
 		const listProducts = container.querySelectorAll<HTMLElement>('div#wishlist_work > div.one_column_work_list > article.one_column_work_item')
 		const gridProducts = container.querySelectorAll<HTMLElement>('div#wishlist_work > ul.n_worklist > li')
 		const products = Iterator.concat(listProducts, gridProducts)
-		console.dir(products)
 
 		const productDomsIter = products
 			.map<[ProductId, HTMLElement] | null>(content => {
